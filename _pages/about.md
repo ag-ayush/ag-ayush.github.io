@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Staff Engineer, Photographer
+subtitle: Staff Software Engineer, Photographer
 
 profile:
   align: right
@@ -25,4 +25,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Staff engineer working on large-scale identity, authentication, and authorization systems with a strong background in reliability engineering and a hobby in photography.
+Staff software engineer working on large-scale identity, authentication, and authorization systems with a strong background in reliability engineering and a hobby in photography.
