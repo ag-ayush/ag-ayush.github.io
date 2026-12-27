@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Ayush Goel",
-    "label": "Senior Software Engineer",
+    "label": "Staff Engineer",
     "image": "",
     "email": "ag.goelayush@gmail.com",
     "phone": "(315) 572-6532",
     "url": "https://ayushgoel.com",
-    "summary": "Senior Software Engineer with expertise in distributed systems, identity platforms, and cloud infrastructure. Proven track record of delivering high-impact features, optimizing costs, and improving system reliability at scale.",
+    "summary": "Staff Engineer with expertise in distributed systems, identity platforms, and cloud infrastructure. Proven track record of delivering high-impact features, optimizing costs, and improving system reliability at scale.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -19,12 +19,25 @@
   "work": [
     {
       "name": "Intuit",
+      "position": "Staff Engineer",
+      "location": "San Diego, CA",
+      "url": "https://www.intuit.com",
+      "startDate": "2026-08-01",
+      "endDate": "",
+      "summary": "Leading critical identity, authentication, and authorization initiatives for Intuit's platform serving hundreds of millions of users.",
+      "highlights": [
+        "Single-handedly designed and shipped Kafka-based eventing for a Tier-1 authorization service (~150K TPS) on critical decision paths, publishing ~3K events per second to the company-wide EventBus; owned it from ADR and schema design through a fail-safe async publisher and multi-region, multi-swimlane rollout with zero customer impact, giving fraud, risk, and analytics teams real-time access to authorization decisions.",
+        "Designed and delivered OAuth-based APIs for bringing Credit Karma information into the Intuit ecosystem following the acquisition, establishing a new pattern for sharing data between the two platforms; rapidly onboarded to a Tier-1 Identity service, drove requirements and contract design with Credit Karma, and coordinated across several teams to deliver in one month against an original one-quarter plan, debugging Credit Karma's Android code outside core domain to accelerate launch."
+      ]
+    },
+    {
+      "name": "Intuit",
       "position": "Senior Software Engineer",
       "location": "San Diego, CA",
       "url": "https://www.intuit.com",
       "startDate": "2024-08-01",
-      "endDate": "",
-      "summary": "Leading critical identity and authentication initiatives for Intuit's platform serving hundreds of millions of users.",
+      "endDate": "2026-08-01",
+      "summary": "Led critical identity and authentication initiatives for Intuit's platform serving hundreds of millions of users.",
       "highlights": [
         "Owned the end-to-end design and delivery of mobile driver’s license (mDL) as an account recovery authenticator, partnering with backend and native mobile teams to launch across five states (CA, GA, CO, OH, IL) and expanding supported recovery options for high-assurance users.",
         "Designed and implemented Redis caching strategy for temporal authentication data after identifying it as a reliability and cost risk; reduced DynamoDB write traffic by ~75% in production (98% in pre-production), mitigated customer impact from AWS system errors, and delivered ~$20K/month in recurring infrastructure savings.",

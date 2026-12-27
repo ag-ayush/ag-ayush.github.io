@@ -1,1 +1,1 @@
-Senior software engineer working on large-scale identity and authentication systems with a strong background in reliability engineering.
+Staff engineer working on large-scale identity, authentication, and authorization systems with a strong background in reliability engineering.
