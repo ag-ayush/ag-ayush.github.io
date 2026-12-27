@@ -1,0 +1,24 @@
+---
+version: 1
+overrides:
+  _includes/cv/education.liquid:
+    owner: al_folio_cv
+    gem_version: 1.0.2
+    upstream_path: templates/cv/education.liquid
+    upstream_sha256: f618efe3bc4caeab8f8f6efaae8386d658d4eb6995ebeb32855e173da37f8d2a
+    local_sha256: 64ad2d74a71723d16c8987a90424d8a5959c36b32b105fae673b14dcc58a16fe
+    acknowledged_at: '2026-12-27'
+  _includes/cv/experience.liquid:
+    owner: al_folio_cv
+    gem_version: 1.0.2
+    upstream_path: templates/cv/experience.liquid
+    upstream_sha256: 901c87d2e97fea8a679d811e83893267b10eec6ae65b34aee95d8948c5c56c2a
+    local_sha256: f37896536d5576c628580c6146bef1b7e12c8e456289b019dfac933a435b95a5
+    acknowledged_at: '2026-12-27'
+  _layouts/post.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _layouts/post.liquid
+    upstream_sha256: b70376c20e97692e319650efd8db6e224439f4ea3257bc32a04b3299d54ad94b
+    local_sha256: 7ad0c17f36e7d46cb76bbe925b89bc1f7c8a8b246bcf537dd0dfacacacce1072
+    acknowledged_at: '2026-12-27'

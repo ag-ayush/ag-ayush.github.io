@@ -277,11 +277,11 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 
 ## Installing and Deploying
 
-For installation and deployment details please refer to [INSTALL.md](INSTALL.md).
+For installation and deployment details please refer to [INSTALL.md](docs/INSTALL.md).
 
 ## Customizing
 
-For customization details please refer to [CUSTOMIZE.md](CUSTOMIZE.md).
+For customization details please refer to [CUSTOMIZE.md](docs/CUSTOMIZE.md).
 
 ## Features
 
@@ -444,11 +444,11 @@ We decided to keep `Axe` runs manual because fixing the issues are not straightf
 
 ## FAQ
 
-For frequently asked questions, please refer to [FAQ.md](FAQ.md).
+For frequently asked questions, please refer to [FAQ.md](docs/FAQ.md).
 
 ## Contributing
 
-Contributions to al-folio are very welcome! Before you get started, please take a look at [the guidelines](CONTRIBUTING.md).
+Contributions to al-folio are very welcome! Before you get started, please take a look at [the guidelines](docs/CONTRIBUTING.md).
 
 If you would like to improve documentation or fix a minor inconsistency or bug, please feel free to send a PR directly to `main`. For more complex issues/bugs or feature requests, please open an issue using the appropriate template.
 
